@@ -7,7 +7,7 @@
 
 # Archagon
 
-Archagon is a Laragon-inspired desktop server manager for Arch Linux. It controls the native `httpd` and `mariadb` services already installed on your system. Archagon **does not install Apache or MariaDB**.
+Archagon is a Laragon-inspired desktop server manager. The original Linux version controls native `httpd` and `mariadb` services. A separate native macOS app is available under [`macos/`](macos/README.md); it uses SwiftUI and does not use a WebView. Archagon **does not install Apache or MariaDB**.
 
 ## Why I built Archagon
 
@@ -69,6 +69,10 @@ npm run tauri build
 
 The built packages are located in:
 `src-tauri/target/release/bundle/`
+
+## macOS native app
+
+Open [`macos/Archagon.xcodeproj`](macos/Archagon.xcodeproj) in Xcode, or follow the [macOS build instructions](macos/README.md). This separate SwiftUI app does not use Tauri or WebView.
 
 ## Polkit / pkexec
 
