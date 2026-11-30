@@ -88,7 +88,7 @@ struct ContentView: View {
             } else {
                 List(model.projects.filter { $0.name.localizedCaseInsensitiveContains(search) }) { project in
                     HStack {
-                        Image(systemName: "folder.fill").foregroundStyle(.accent)
+                        Image(systemName: "folder.fill").foregroundStyle(Color.accentColor)
                         VStack(alignment: .leading) { Text(project.name).font(.headline); Text(project.kind + " · " + project.url.path).font(.caption).foregroundStyle(.secondary) }
                         Spacer()
                         Button("Open") { model.open(project) }
