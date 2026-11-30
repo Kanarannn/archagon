@@ -2,9 +2,6 @@ name: Build macOS release asset
 
 on:
   push:
-    branches:
-      - main
-      - release/macos-v0.3.0-assets
     tags:
       - "v*"
   workflow_dispatch:
